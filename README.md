@@ -2,7 +2,8 @@
  
  ## "⋅˚₊‧ ୨୧ ‧₊˚ ⋅ok but what if....⋅˚₊‧ ୨୧ ‧₊˚ ⋅"
 
-<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/6b474965-427b-4bfd-9343-8b8a2a8d89dc" />
+<img width="1038" height="585" alt="image" src="https://github.com/user-attachments/assets/e8c1d7b4-a979-42db-b577-267ffe9cca13" />
+
 
 
 <details>
