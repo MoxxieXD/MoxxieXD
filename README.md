@@ -24,7 +24,8 @@
  </p>
 </details>
 
-<img width="842" height="584" alt="image" src="https://github.com/user-attachments/assets/0ce24ffa-4c5c-41d0-bb01-dafbbab2b330" />
+<img width="842" height="584" alt="image" src="https://github.com/user-attachments/assets/a0de3988-9977-4147-b7f5-1f0d30d2f908" />
+
 
 
 
