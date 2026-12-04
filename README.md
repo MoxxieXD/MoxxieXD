@@ -25,7 +25,8 @@
  </p>
 </details>
 
-<img width="842" height="584" alt="image" src="https://github.com/user-attachments/assets/a0de3988-9977-4147-b7f5-1f0d30d2f908" />
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw8TJSgv1s60zNPX3wlUvRxpNtpcJF7qyJEbNgx2dMGIS_eh2DolfiEKI&amp;s=10" alt="Dandy&#39;s World fan characters: Dessa &amp; &#39;D&#39; toonsona reveal | TikTok"/><img width="515" height="596" alt="image" src="https://github.com/user-attachments/assets/ca84ab48-5deb-4ac2-846b-89ed64aa3fd0" />
+
 
 
 
