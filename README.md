@@ -1,6 +1,6 @@
 <div align="center">
  
- ## "⋅˚₊‧ ୨୧ ‧₊˚ ⋅ok but what if....⋅˚₊‧ ୨୧ ‧₊˚ ⋅"
+ ## "⋅˚₊‧ ୨୧ ‧₊˚ "⋅Though, I feel like you wouldn't care all that much?".⋅˚₊‧ ୨୧ ‧₊˚ ⋅"
 
 
 <img width="460" height="162" alt="image" src="https://github.com/user-attachments/assets/6bf9515a-1732-4ee0-8a96-5036a32623c6" />
