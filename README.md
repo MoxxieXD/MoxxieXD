@@ -20,8 +20,8 @@
 </details>
 
 <details>
-  <summary> Socials !</summary>
-  <p>⋅˚₊‧ ୨୧ ‧Discord: moxxie_xd, friend requests welcome, just tell me how you found me first....Always happy to make friends! Roblox (i dont play often) - cheeseybreadcheese, spotify -MoxxieXD₊˚ ⋅˚₊‧ ୨୧ ‧₊˚ ⋅
+  <summary> Facts?! </summary>
+  <p>⋅˚₊‧ ୨୧ I have Autism, Adhd, Dispraxia, and Colorblindness. I absolutely adore hugs and cuddles, to be honest, savory is better than sweet. I am sleep deprived :,D₊ I also crave affection a lot......˚ ⋅˚₊‧ ୨୧ ‧₊˚ ⋅
  </p>
 </details>
 
