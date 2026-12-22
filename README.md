@@ -10,7 +10,7 @@
 
 <details>
   <summary> information!! !</summary>
-  <p>⋅˚₊‧ ୨୧ ‧₊˚ ⋅ ʏᴏ! ᴡᴀꜱꜱᴜᴘ, ɪ'ᴍ ᴍᴏxxɪᴇ, ɪ ᴀᴍ ᴀ ɢɪʀʟ ᴡɪᴛʜ ᴀustism and Aᴅʜᴅ. ɪ ᴀᴍ ᴀ ʀᴜꜱꜱɪᴀɴ ɴᴇᴡ ᴢᴇᴀʟᴀɴᴅᴇʀ! ɪ ᴀᴍ ꜱᴜᴘᴇʀꜱᴜᴘᴇʀ ꜰʀɪᴇɴᴅʟʏ ᴀɴᴅ ʟᴏᴠᴇ ɪɴᴛᴇʀᴀᴄᴛɪɴɢ ᴡɪᴛʜ ᴏᴛʜᴇʀꜱ!! ɪ ᴀᴍ ᴀ ʏᴜᴍᴇꜱʜɪᴘᴘᴇʀ ᴀɴᴅ ᴀ ꜰɪᴄᴛɪᴏɴᴋɪɴ ᴛᴏᴏ, ꜰᴇᴇʟ ꜰʀᴇᴇ ᴛᴏ ᴀꜱᴋ ᴀʙᴏᴜᴛ ᴍʏ ꜰ/ᴏꜱ ᴀɴᴅ ᴋɪɴꜱ!! ^^ ᴅᴏ ɴᴏᴛᴇ ᴛʜᴀᴛ ɪ ᴀᴍ ᴏᴠᴇʀ ɴᴇʀᴠᴏᴜꜱ ᴀ ʟᴏᴛ ᴀɴᴅ ᴅᴏ ɢᴇᴛ ᴏᴠᴇʀᴡʜᴇʟᴍᴇᴅ ᴇᴀꜱɪʟʏ! I'm normally super super friendly, please be my friend!!!!!!!!! Oh yeh, and I like dyle x Dioda don't kill me⋅˚₊‧ ୨୧ ‧₊˚ ⋅!</p>
+  <p>⋅˚₊‧ ୨୧ ‧₊˚ ⋅ Hello! I'm Moxxie,I am a SUPER friendly person and I absolutely adore affection. I love petnames SO much and I absolutely adore talking with people so always feel free to interact. I get frequent headaches now and around so please do interact with care if I seem dry because its probably that my head is killing me. I am both a yumeshipper and a fictionkin too!⋅˚₊‧ ୨୧ ‧₊˚ ⋅!</p>
 </details>
 
 <details>
